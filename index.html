@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impressions Clinic — Dr. Ruqayyah Al-Aqla | Dermatology & Aesthetics, Riyadh</title>
+    <meta name="description" content="Riyadh's most refined medical aesthetic clinic, led by Dr. Ruqayyah Al-Aqla — Saudi Arabia's pioneering female dermatologist. Forty years of the gentlest hands in the Kingdom.">
+    <meta name="theme-color" content="#1A1614">
+
+    <link rel="icon" type="image/webp" href="assets/images/logo.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Tajawal:wght@300;400;500;700;800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- SVG noise filter for grain overlay -->
+<svg style="position:fixed;width:0;height:0" aria-hidden="true">
+    <filter id="grain">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+    </filter>
+</svg>
+
+<!-- =================== HEADER / NAV =================== -->
+<header class="site-header" id="siteHeader">
+    <div class="nav-container">
+        <a href="#top" class="nav-logo" aria-label="Impressions Clinic — home">
+            <img src="assets/images/logo.webp" alt="Impressions Clinic emblem" width="64" height="64">
+            <span class="nav-logo-text">
+                <span class="nav-logo-primary">Impressions</span>
+                <span class="nav-logo-sub">CLINIC</span>
+            </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+            <a href="#legacy" data-en="The Legacy" data-ar="الإرث">The Legacy</a>
+            <a href="#treatments" data-en="Treatments" data-ar="العلاجات">Treatments</a>
+            <a href="#experience" data-en="The Clinic" data-ar="العيادة">The Clinic</a>
+            <a href="#stories" data-en="Patient Stories" data-ar="آراء المريضات">Patient Stories</a>
+            <a href="#visit" data-en="Visit" data-ar="الزيارة">Visit</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+                <span class="lang-toggle-label">العربية</span>
+            </button>
+            <a href="https://wa.me/966506185566" class="btn btn-primary nav-cta" target="_blank" rel="noopener noreferrer">
+                <span data-en="Book Now" data-ar="احجزي موعدك">Book Now</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation" aria-hidden="true">
+    <nav class="mobile-nav-links">
+        <a href="#legacy" data-en="The Legacy" data-ar="الإرث">The Legacy</a>
+        <a href="#treatments" data-en="Treatments" data-ar="العلاجات">Treatments</a>
+        <a href="#experience" data-en="The Clinic" data-ar="العيادة">The Clinic</a>
+        <a href="#stories" data-en="Patient Stories" data-ar="آراء المريضات">Patient Stories</a>
+        <a href="#visit" data-en="Visit" data-ar="الزيارة">Visit</a>
+    </nav>
+    <div class="mobile-nav-cta">
+        <button class="lang-toggle lang-toggle--mobile" id="langToggleMobile" aria-label="Switch language">
+            <span class="lang-toggle-label">العربية</span>
+        </button>
+        <a href="https://wa.me/966506185566" class="btn btn-primary btn-block" target="_blank" rel="noopener noreferrer">
+            <span data-en="Book via WhatsApp" data-ar="احجزي عبر واتساب">Book via WhatsApp</span>
+        </a>
+    </div>
+</div>
+
+<main id="top">
+
+<!-- =================== HERO =================== -->
+<section class="hero" aria-label="Introduction">
+    <div class="hero-bg">
+        <img src="assets/images/hero-bg.webp" alt="" loading="eager" fetchpriority="high">
+        <div class="hero-bg-overlay"></div>
+    </div>
+
+    <div class="hero-container">
+        <p class="hero-eyebrow" data-en="Riyadh &nbsp;·&nbsp; Est. 2016" data-ar="الرياض &nbsp;·&nbsp; تأسست 2016">Riyadh &nbsp;·&nbsp; Est. 2016</p>
+
+        <h1 class="hero-title">
+            <span class="hero-title-line" data-en="The gentlest" data-ar="ألطف">
+                <span class="gt gt-1">The</span>
+                <span class="gt gt-2">gentlest</span>
+            </span>
+            <span class="hero-title-italic" data-en="hands" data-ar="الأيدي">hands</span>
+            <span class="hero-title-line" data-en="in the Kingdom." data-ar="في المملكة.">
+                <span class="gt gt-3">in the</span>
+                <span class="gt gt-1">Kingdom.</span>
+            </span>
+        </h1>
+
+        <p class="hero-lede" data-en="Saudi Arabia's first female dermatologist has spent four decades refining one thing — a result so natural, nobody can name it. Only notice it."
+           data-ar="أول طبيبة جلدية في المملكة العربية السعودية قضت أربعة عقود في إتقان شيء واحد — نتيجة طبيعية لا يمكن لأحد أن يسميها. فقط يلاحظها.">
+            Saudi Arabia's first female dermatologist has spent four decades refining one thing — a result so natural, nobody can name it. Only notice it.
+        </p>
+
+        <div class="hero-cta-row">
+            <a href="https://wa.me/966506185566" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
+                <span data-en="Begin a Consultation" data-ar="ابدئي الاستشارة">Begin a Consultation</span>
+            </a>
+            <a href="#legacy" class="btn btn-ghost btn-lg">
+                <span data-en="Meet Dr. Ruqayyah" data-ar="تعرفي على د. رقية">Meet Dr. Ruqayyah</span>
+            </a>
+        </div>
+
+        <div class="hero-meta">
+            <div class="hero-meta-item">
+                <span class="hero-meta-k">4.7</span>
+                <span class="hero-meta-v" data-en="Google &amp; 486 voices" data-ar="جوجل و 486 صوتًا">Google &amp; 486 voices</span>
+            </div>
+            <div class="hero-meta-divider" aria-hidden="true"></div>
+            <div class="hero-meta-item">
+                <span class="hero-meta-k" data-en="40 yrs" data-ar="40 سنة">40 yrs</span>
+                <span class="hero-meta-v" data-en="of clinical artistry" data-ar="من الفن الطبي">of clinical artistry</span>
+            </div>
+            <div class="hero-meta-divider" aria-hidden="true"></div>
+            <div class="hero-meta-item">
+                <span class="hero-meta-k" data-en="Women-owned" data-ar="ملك امرأة">Women-owned</span>
+                <span class="hero-meta-v" data-en="Saudi consultant" data-ar="استشارية سعودية">Saudi consultant</span>
+            </div>
+        </div>
+    </div>
+
+    <a href="#legacy" class="hero-scroll" aria-label="Scroll to next section">
+        <span aria-hidden="true"></span>
+    </a>
+</section>
+
+<!-- =================== LEGACY / DOCTOR =================== -->
+<section class="legacy" id="legacy" aria-labelledby="legacy-heading">
+    <div class="container">
+        <div class="legacy-grid">
+            <div class="legacy-figure">
+                <div class="legacy-figure-frame">
+                    <img src="assets/images/treatment-closeup.webp" alt="Editorial still life of a delicate dermatology tool on champagne silk" loading="lazy">
+                </div>
+                <div class="legacy-figure-caption" aria-hidden="true">
+                    <span class="caption-lettermark">R.</span>
+                    <span class="caption-text" data-en="Dr. Ruqayyah Al-Aqla" data-ar="د. رقية العقلا">Dr. Ruqayyah Al-Aqla</span>
+                </div>
+            </div>
+
+            <div class="legacy-content">
+                <p class="section-eyebrow" data-en="The Legacy" data-ar="الإرث">The Legacy</p>
+
+                <h2 id="legacy-heading" class="section-title">
+                    <span data-en="The first woman to " data-ar="أول امرأة ">The first woman to </span>
+                    <em data-en="read" data-ar="تقرأ">read</em>
+                    <span data-en=" Saudi skin." data-ar=" البشرة السعودية.">
+                         Saudi skin.
+                    </span>
+                </h2>
+
+                <div class="legacy-body">
+                    <p data-en="Before there was a name for what she does, Dr. Ruqayyah Al-Aqla was doing it — quietly, precisely, and with the kind of restraint that only comes from caring more about the face than the invoice."
+                       data-ar="قبل أن يكون لما تفعله اسم، كانت الدكتورة رقية العقلا تفعله — بهدوء، وبدقة، وبضبط النفس الذي لا يأتي إلا ممن تهتم بالوجه أكثر من الفاتورة.">
+                        Before there was a name for what she does, Dr. Ruqayyah Al-Aqla was doing it — quietly, precisely, and with the kind of restraint that only comes from caring more about the face than the invoice.
+                    </p>
+                    <p data-en="Saudi Arabia's first female dermatologist. A consultant in dermatology, laser medicine, and aesthetic surgery. A practitioner who will tell you — often — that you don't need the thing you came in asking for."
+                       data-ar="أول طبيبة جلدية في المملكة العربية السعودية. استشارية في الأمراض الجلدية وطب الليزر والطب التجميلي. طبيبة تخبرك — غالبًا — أنكِ لستِ بحاجة إلى الشيء الذي أتيتِ تطلبينه.">
+                        Saudi Arabia's first female dermatologist. A consultant in dermatology, laser medicine, and aesthetic surgery. A practitioner who will tell you — often — that you don't need the thing you came in asking for.
+                    </p>
+                </div>
+
+                <dl class="legacy-stats">
+                    <div class="legacy-stat">
+                        <dt data-en="Since" data-ar="منذ">Since</dt>
+                        <dd>1985</dd>
+                    </div>
+                    <div class="legacy-stat">
+                        <dt data-en="Board-certified" data-ar="شهادة البورد">Board-certified</dt>
+                        <dd data-en="Dermatology · Laser · Aesthetics" data-ar="أمراض جلدية · ليزر · تجميل">Dermatology · Laser · Aesthetics</dd>
+                    </div>
+                    <div class="legacy-stat">
+                        <dt data-en="Philosophy" data-ar="الفلسفة">Philosophy</dt>
+                        <dd data-en="Enhance, never alter." data-ar="تحسين، لا تغيير.">Enhance, never alter.</dd>
+                    </div>
+                </dl>
+
+                <div class="legacy-quote">
+                    <blockquote>
+                        <p data-en="&ldquo;She tells you what you need and, more importantly, what you don't. That honesty is rarer than her technique — and her technique is the best in the Kingdom.&rdquo;"
+                           data-ar="&laquo;تخبركِ بما تحتاجين إليه، والأهم من ذلك، بما لا تحتاجين إليه. هذه الصراحة أندر من تقنيتها — وتقنيتها هي الأفضل في المملكة.&raquo;">
+                            &ldquo;She tells you what you need and, more importantly, what you don't. That honesty is rarer than her technique — and her technique is the best in the Kingdom.&rdquo;
+                        </p>
+                        <footer data-en="— A patient of 9 years" data-ar="— مريضة منذ 9 سنوات">— A patient of 9 years</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =================== TREATMENTS =================== -->
+<section class="treatments" id="treatments" aria-labelledby="treatments-heading">
+    <div class="container">
+        <header class="section-header">
+            <p class="section-eyebrow" data-en="Signature Treatments" data-ar="العلاجات المميزة">Signature Treatments</p>
+            <h2 id="treatments-heading" class="section-title">
+                <span data-en="Eight disciplines," data-ar="ثمانية تخصصات،">Eight disciplines,</span><br>
+                <em data-en="one pair of hands." data-ar="يدان واحدتان.">one pair of hands.</em>
+            </h2>
+            <p class="section-lede" data-en="Every procedure at Impressions Clinic is performed by Dr. Ruqayyah herself. No trainees, no handoffs."
+               data-ar="كل إجراء في عيادات إمبريشنز تؤديه الدكتورة رقية بنفسها. لا متدربين، ولا تسليم.">
+                Every procedure at Impressions Clinic is performed by Dr. Ruqayyah herself. No trainees, no handoffs.
+            </p>
+        </header>
+
+        <div class="treatments-grid">
+            <article class="treatment-card treatment-card--hero">
+                <div class="treatment-card-number">01</div>
+                <h3 data-en="Natural Botox" data-ar="البوتكس الطبيعي">Natural Botox</h3>
+                <p data-en="A conservative dosage, mapped to your expression — not a flattened version of it. You'll look rested. You won't look frozen."
+                   data-ar="جرعة محسوبة، مرسومة على حسب ملامحك — لا نسخة مسطحة منها. ستبدين مرتاحة. لن تبدي متجمدة.">
+                    A conservative dosage, mapped to your expression — not a flattened version of it. You'll look rested. You won't look frozen.
+                </p>
+                <div class="treatment-card-meta">
+                    <span class="treatment-card-tag" data-en="Face · Forehead · Underarm" data-ar="الوجه · الجبين · تحت الإبط">Face · Forehead · Underarm</span>
+                </div>
+            </article>
+
+            <article class="treatment-card">
+                <div class="treatment-card-number">02</div>
+                <h3 data-en="Dermal Fillers" data-ar="الفيلر">Dermal Fillers</h3>
+                <p data-en="One millimetre at a time. Volume where it's missing, nowhere it isn't."
+                   data-ar="ملليمتر واحد في كل مرة. حجم حيث ينقص، لا شيء غير ذلك.">
+                    One millimetre at a time. Volume where it's missing, nowhere it isn't.
+                </p>
+                <span class="treatment-card-tag" data-en="Lips · Cheeks · Under-eye" data-ar="الشفاه · الخدين · تحت العين">Lips · Cheeks · Under-eye</span>
+            </article>
+
+            <article class="treatment-card">
+                <div class="treatment-card-number">03</div>
+                <h3 data-en="HydraFacial" data-ar="هايدرا فيشل">HydraFacial</h3>
+                <p data-en="Medical-grade cleanse, extract, and hydrate. The facial that actually does something."
+                   data-ar="تنظيف واستخراج وترطيب بمعايير طبية. الفيشل الذي يُحدث فرقًا حقيقيًا.">
+                    Medical-grade cleanse, extract, and hydrate. The facial that actually does something.
+                </p>
+                <span class="treatment-card-tag" data-en="60 min" data-ar="60 دقيقة">60 min</span>
+            </article>
+
+            <article class="treatment-card">
+                <div class="treatment-card-number">04</div>
+                <h3 data-en="Laser Therapy" data-ar="العلاج بالليزر">Laser Therapy</h3>
+                <p data-en="Fractional and hair-removal protocols calibrated to your skin — not a default setting."
+                   data-ar="بروتوكولات ليزر تجزيئي وإزالة شعر معايرة لبشرتك — لا إعداد افتراضي.">
+                    Fractional and hair-removal protocols calibrated to your skin — not a default setting.
+                </p>
+                <span class="treatment-card-tag" data-en="Fractional · Hair · Pigment" data-ar="تجزيئي · شعر · تصبغ">Fractional · Hair · Pigment</span>
+            </article>
+
+            <article class="treatment-card">
+                <div class="treatment-card-number">05</div>
+                <h3 data-en="Medical Dermatology" data-ar="الأمراض الجلدية">Medical Dermatology</h3>
+                <p data-en="Eczema. Acne. Melasma. Warts. The conditions that need a diagnostician, not a technician."
+                   data-ar="الإكزيما. حب الشباب. الكلف. الثآليل. الحالات التي تحتاج إلى طبيبة تشخص، لا فنية تنفذ.">
+                    Eczema. Acne. Melasma. Warts. The conditions that need a diagnostician, not a technician.
+                </p>
+                <span class="treatment-card-tag" data-en="Clinical · All skin types" data-ar="سريري · لجميع أنواع البشرة">Clinical · All skin types</span>
+            </article>
+
+            <article class="treatment-card">
+                <div class="treatment-card-number">06</div>
+                <h3 data-en="Pigment &amp; Melasma" data-ar="التصبغ والكلف">Pigment &amp; Melasma</h3>
+                <p data-en="A protocol refined on Arab skin for 40 years. Nothing off-the-shelf."
+                   data-ar="بروتوكول صُقل على البشرة العربية لأربعين عامًا. لا شيء جاهز.">
+                    A protocol refined on Arab skin for 40 years. Nothing off-the-shelf.
+                </p>
+                <span class="treatment-card-tag" data-en="Topical · In-clinic · Home care" data-ar="موضعي · بالعيادة · رعاية منزلية">Topical · In-clinic · Home care</span>
+            </article>
+
+            <article class="treatment-card">
+                <div class="treatment-card-number">07</div>
+                <h3 data-en="Hair Restoration" data-ar="علاج الشعر">Hair Restoration</h3>
+                <p data-en="Scalp diagnostics and evidence-based treatment for thinning and alopecia."
+                   data-ar="تشخيص فروة الرأس وعلاج قائم على الأدلة لتساقط الشعر والثعلبة.">
+                    Scalp diagnostics and evidence-based treatment for thinning and alopecia.
+                </p>
+                <span class="treatment-card-tag" data-en="Scalp · PRP · Therapeutic" data-ar="فروة الرأس · بلازما · علاجي">Scalp · PRP · Therapeutic</span>
+            </article>
+
+            <article class="treatment-card">
+                <div class="treatment-card-number">08</div>
+                <h3 data-en="Bespoke Skincare" data-ar="رعاية مخصصة">Bespoke Skincare</h3>
+                <p data-en="Formulated after your consultation. Not sold before it."
+                   data-ar="تُحضَّر بعد استشارتك. لا تُباع قبلها.">
+                    Formulated after your consultation. Not sold before it.
+                </p>
+                <span class="treatment-card-tag" data-en="Personalised · Dispensed in-clinic" data-ar="مخصص · يُصرف بالعيادة">Personalised · Dispensed in-clinic</span>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- =================== TEXTURE DIVIDER =================== -->
+<div class="texture-divider" aria-hidden="true">
+    <img src="assets/images/texture-gold.webp" alt="" loading="lazy">
+</div>
+
+<!-- =================== EXPERIENCE / GALLERY =================== -->
+<section class="experience" id="experience" aria-labelledby="experience-heading">
+    <div class="container">
+        <header class="section-header section-header--left">
+            <p class="section-eyebrow" data-en="The Experience" data-ar="التجربة">The Experience</p>
+            <h2 id="experience-heading" class="section-title">
+                <span data-en="A clinic that feels" data-ar="عيادة تشبه">A clinic that feels</span><br>
+                <em data-en="like a private maison." data-ar="دارًا خاصة.">like a private maison.</em>
+            </h2>
+        </header>
+
+        <div class="experience-layout">
+            <figure class="experience-figure experience-figure--lg">
+                <img src="assets/images/interior-reception.webp" alt="The clinic's curved-arch reception area with warm pendant lighting and a dark walnut desk" loading="lazy">
+                <figcaption data-en="The Arrival" data-ar="الاستقبال">The Arrival</figcaption>
+            </figure>
+
+            <div class="experience-text">
+                <p data-en="We are located in Al Rabi, Riyadh — on the quiet side of the street, with parking at the door and a reception that is, by design, never rushed."
+                   data-ar="نقع في حي الربيع بالرياض — في الجهة الهادئة من الشارع، مع موقف سيارات عند الباب، واستقبال مصمم بحيث لا يكون مستعجلًا أبدًا.">
+                    We are located in Al Rabi, Riyadh — on the quiet side of the street, with parking at the door and a reception that is, by design, never rushed.
+                </p>
+                <p data-en="Every consultation is private. Every treatment room is finished in champagne linen, brushed brass, and soft warm light. The instruments are surgical-grade. The atmosphere is not."
+                   data-ar="كل استشارة خاصة. كل غرفة علاج منتهية بالكتان الشامبانيائي والنحاس المصقول والإضاءة الدافئة الناعمة. الأدوات بمستوى جراحي. الأجواء ليست كذلك.">
+                    Every consultation is private. Every treatment room is finished in champagne linen, brushed brass, and soft warm light. The instruments are surgical-grade. The atmosphere is not.
+                </p>
+            </div>
+
+            <figure class="experience-figure experience-figure--sm">
+                <img src="assets/images/interior-treatment.webp" alt="A treatment room with a tufted champagne chaise, brass sconces, and sheer linen curtains" loading="lazy">
+                <figcaption data-en="The Treatment Room" data-ar="غرفة العلاج">The Treatment Room</figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+
+<!-- =================== STORIES / REVIEWS =================== -->
+<section class="stories" id="stories" aria-labelledby="stories-heading">
+    <div class="container">
+        <header class="section-header">
+            <p class="section-eyebrow" data-en="Patient Stories" data-ar="آراء المريضات">Patient Stories</p>
+            <h2 id="stories-heading" class="section-title">
+                <span data-en="Forty years of" data-ar="أربعون عامًا من">Forty years of</span>
+                <em data-en="&ldquo;only her.&rdquo;" data-ar="&laquo;هي فقط.&raquo;">&ldquo;only her.&rdquo;</em>
+            </h2>
+        </header>
+    </div>
+
+    <!-- Marquee-style continuous scroll -->
+    <div class="stories-marquee" aria-hidden="false">
+        <div class="stories-track">
+            <!-- Row 1 -->
+            <figure class="story">
+                <blockquote data-en="&ldquo;She actually cares about her patients versus seeing them as dollar signs. A bit pricey compared to other places — however, after today's experience with her, she's worth it.&rdquo;"
+                            data-ar="&laquo;تهتم فعلاً بمريضاتها بدلاً من رؤيتهن علامات للدولار. أغلى قليلاً من الأماكن الأخرى — ومع ذلك، بعد تجربة اليوم معها، تستحق ذلك.&raquo;">
+                    &ldquo;She actually cares about her patients versus seeing them as dollar signs. A bit pricey compared to other places — however, after today's experience with her, she's worth it.&rdquo;
+                </blockquote>
+                <figcaption>
+                    <span class="story-name">Shabnam Rahimi</span>
+                    <span class="story-meta">Google · ★★★★★</span>
+                </figcaption>
+            </figure>
+
+            <figure class="story">
+                <blockquote data-en="&ldquo;Only Dr. Ruqaya Al-Okla touches my face.&rdquo;"
+                            data-ar="&laquo;فقط د. رقية العقلا تلمس وجهي.&raquo;">
+                    &ldquo;Only Dr. Ruqaya Al-Okla touches my face.&rdquo;
+                </blockquote>
+                <figcaption>
+                    <span class="story-name">Luela Acosta</span>
+                    <span class="story-meta">Google · ★★★★★</span>
+                </figcaption>
+            </figure>
+
+            <figure class="story">
+                <blockquote data-en="&ldquo;She tells you what you need and what you don't. Without exaggeration, I've never seen anyone with her hands.&rdquo;"
+                            data-ar="&laquo;تخبركِ بما تحتاجينه وما لا تحتاجينه. بلا مبالغة، لم أرَ مثل يديها.&raquo;">
+                    &ldquo;She tells you what you need and what you don't. Without exaggeration, I've never seen anyone with her hands.&rdquo;
+                </blockquote>
+                <figcaption>
+                    <span class="story-name">Ayat Sabbahi</span>
+                    <span class="story-meta">Google Local Guide · ★★★★★</span>
+                </figcaption>
+            </figure>
+
+            <figure class="story">
+                <blockquote data-en="&ldquo;Dr. Ruqayyah has a very gentle hand, and the results are outstanding. I highly recommend this clinic to anyone looking for excellent and beautiful results.&rdquo;"
+                            data-ar="&laquo;للدكتورة رقية يدٌ لطيفة جدًا، والنتائج متميزة. أنصح بهذه العيادة لكل من تبحث عن نتائج جميلة ومميزة.&raquo;">
+                    &ldquo;Dr. Ruqayyah has a very gentle hand, and the results are outstanding. I highly recommend this clinic to anyone looking for excellent and beautiful results.&rdquo;
+                </blockquote>
+                <figcaption>
+                    <span class="story-name">Ph Amal</span>
+                    <span class="story-meta">Google · ★★★★★</span>
+                </figcaption>
+            </figure>
+
+            <figure class="story">
+                <blockquote data-en="&ldquo;I've been with her since 2017. I've tried many others, but her Botox is different — she keeps your facial features intact.&rdquo;"
+                            data-ar="&laquo;معها منذ 2017. جربت غيرها كثيرًا، لكن بوتوكسها مختلف — تحافظ على ملامح وجهك.&raquo;">
+                    &ldquo;I've been with her since 2017. I've tried many others, but her Botox is different — she keeps your facial features intact.&rdquo;
+                </blockquote>
+                <figcaption>
+                    <span class="story-name">Ghada Alsubaie</span>
+                    <span class="story-meta">Google Local Guide · ★★★★★</span>
+                </figcaption>
+            </figure>
+
+            <figure class="story">
+                <blockquote data-en="&ldquo;The first female dermatologist in Saudi Arabia. I trust and feel confident. Patients of all ages with different conditions — that shows her extensive expertise.&rdquo;"
+                            data-ar="&laquo;أول طبيبة جلدية في المملكة. أثق وأشعر بالاطمئنان. مريضات من كل الأعمار بحالات مختلفة — هذا يُظهر خبرتها الواسعة.&raquo;">
+                    &ldquo;The first female dermatologist in Saudi Arabia. I trust and feel confident. Patients of all ages with different conditions — that shows her extensive expertise.&rdquo;
+                </blockquote>
+                <figcaption>
+                    <span class="story-name">LM K.</span>
+                    <span class="story-meta">Google Local Guide · ★★★★★</span>
+                </figcaption>
+            </figure>
+        </div>
+
+        <!-- Duplicate for seamless loop -->
+        <div class="stories-track" aria-hidden="true">
+            <figure class="story">
+                <blockquote data-en="&ldquo;She actually cares about her patients versus seeing them as dollar signs. A bit pricey compared to other places — however, after today's experience with her, she's worth it.&rdquo;"
+                            data-ar="&laquo;تهتم فعلاً بمريضاتها بدلاً من رؤيتهن علامات للدولار. أغلى قليلاً من الأماكن الأخرى — ومع ذلك، بعد تجربة اليوم معها، تستحق ذلك.&raquo;">
+                    &ldquo;She actually cares about her patients versus seeing them as dollar signs. A bit pricey compared to other places — however, after today's experience with her, she's worth it.&rdquo;
+                </blockquote>
+                <figcaption>
+                    <span class="story-name">Shabnam Rahimi</span>
+                    <span class="story-meta">Google · ★★★★★</span>
+                </figcaption>
+            </figure>
+            <figure class="story">
+                <blockquote data-en="&ldquo;Only Dr. Ruqaya Al-Okla touches my face.&rdquo;" data-ar="&laquo;فقط د. رقية العقلا تلمس وجهي.&raquo;">&ldquo;Only Dr. Ruqaya Al-Okla touches my face.&rdquo;</blockquote>
+                <figcaption><span class="story-name">Luela Acosta</span><span class="story-meta">Google · ★★★★★</span></figcaption>
+            </figure>
+            <figure class="story">
+                <blockquote data-en="&ldquo;She tells you what you need and what you don't. Without exaggeration, I've never seen anyone with her hands.&rdquo;" data-ar="&laquo;تخبركِ بما تحتاجينه وما لا تحتاجينه. بلا مبالغة، لم أرَ مثل يديها.&raquo;">&ldquo;She tells you what you need and what you don't. Without exaggeration, I've never seen anyone with her hands.&rdquo;</blockquote>
+                <figcaption><span class="story-name">Ayat Sabbahi</span><span class="story-meta">Google Local Guide · ★★★★★</span></figcaption>
+            </figure>
+            <figure class="story">
+                <blockquote data-en="&ldquo;Dr. Ruqayyah has a very gentle hand, and the results are outstanding. I highly recommend this clinic.&rdquo;" data-ar="&laquo;للدكتورة رقية يدٌ لطيفة جدًا، والنتائج متميزة. أنصح بهذه العيادة.&raquo;">&ldquo;Dr. Ruqayyah has a very gentle hand, and the results are outstanding. I highly recommend this clinic.&rdquo;</blockquote>
+                <figcaption><span class="story-name">Ph Amal</span><span class="story-meta">Google · ★★★★★</span></figcaption>
+            </figure>
+            <figure class="story">
+                <blockquote data-en="&ldquo;I've been with her since 2017. I've tried many others, but her Botox is different.&rdquo;" data-ar="&laquo;معها منذ 2017. جربت غيرها كثيرًا، لكن بوتوكسها مختلف.&raquo;">&ldquo;I've been with her since 2017. I've tried many others, but her Botox is different.&rdquo;</blockquote>
+                <figcaption><span class="story-name">Ghada Alsubaie</span><span class="story-meta">Google Local Guide · ★★★★★</span></figcaption>
+            </figure>
+            <figure class="story">
+                <blockquote data-en="&ldquo;The first female dermatologist in Saudi Arabia. I trust and feel confident.&rdquo;" data-ar="&laquo;أول طبيبة جلدية في المملكة. أثق وأشعر بالاطمئنان.&raquo;">&ldquo;The first female dermatologist in Saudi Arabia. I trust and feel confident.&rdquo;</blockquote>
+                <figcaption><span class="story-name">LM K.</span><span class="story-meta">Google Local Guide · ★★★★★</span></figcaption>
+            </figure>
+        </div>
+    </div>
+
+    <p class="stories-footnote" data-en="4.7 on Google · 486 reviews · Quotes translated from English &amp; Arabic reviewers."
+       data-ar="4.7 على جوجل · 486 تقييمًا · اقتباسات مترجمة من مراجعين بالإنجليزية والعربية.">
+        4.7 on Google · 486 reviews · Quotes translated from English &amp; Arabic reviewers.
+    </p>
+</section>
+
+<!-- =================== VISIT =================== -->
+<section class="visit" id="visit" aria-labelledby="visit-heading">
+    <div class="container">
+        <div class="visit-grid">
+            <div class="visit-content">
+                <p class="section-eyebrow" data-en="Visit Impressions" data-ar="زيارة إمبريشنز">Visit Impressions</p>
+                <h2 id="visit-heading" class="section-title">
+                    <span data-en="Al Rabi, Riyadh." data-ar="حي الربيع، الرياض.">Al Rabi, Riyadh.</span><br>
+                    <em data-en="Doors open at 3." data-ar="الأبواب تفتح الساعة 3.">Doors open at 3.</em>
+                </h2>
+
+                <address class="visit-info">
+                    <div class="visit-info-block visit-info-block--static">
+                        <span class="visit-info-label" data-en="Address" data-ar="العنوان">Address</span>
+                        <span class="visit-info-value">7989 Al Qala'a, 2918, Street<br>Al Rabi, Riyadh 13316<br><span data-en="Saudi Arabia" data-ar="المملكة العربية السعودية">Saudi Arabia</span></span>
+                    </div>
+
+                    <div class="visit-info-block visit-info-block--static">
+                        <span class="visit-info-label" data-en="Hours" data-ar="الساعات">Hours</span>
+                        <span class="visit-info-value">
+                            <span class="visit-hours-row"><span data-en="Sat – Wed" data-ar="السبت – الأربعاء">Sat – Wed</span><span>3 – 9:45 PM</span></span>
+                            <span class="visit-hours-row"><span data-en="Thursday" data-ar="الخميس">Thursday</span><span>1 – 7 PM</span></span>
+                            <span class="visit-hours-row visit-hours-row--muted"><span data-en="Friday" data-ar="الجمعة">Friday</span><span data-en="Closed" data-ar="مغلق">Closed</span></span>
+                        </span>
+                    </div>
+
+                    <div class="visit-info-block">
+                        <span class="visit-info-label" data-en="Direct" data-ar="مباشر">Direct</span>
+                        <a href="tel:+966506185566" class="visit-info-value visit-info-link">+966 50 618 5566</a>
+                    </div>
+
+                    <div class="visit-info-block">
+                        <span class="visit-info-label" data-en="WhatsApp" data-ar="واتساب">WhatsApp</span>
+                        <a href="https://wa.me/966506185566" target="_blank" rel="noopener noreferrer" class="visit-info-value visit-info-link" data-en="Message the clinic" data-ar="مراسلة العيادة">Message the clinic</a>
+                    </div>
+
+                    <div class="visit-info-block">
+                        <span class="visit-info-label">Instagram</span>
+                        <a href="https://instagram.com/impressions.clinic" target="_blank" rel="noopener noreferrer" class="visit-info-value visit-info-link">@impressions.clinic</a>
+                    </div>
+                </address>
+
+                <div class="visit-cta">
+                    <a href="https://wa.me/966506185566" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
+                        <span data-en="Book via WhatsApp" data-ar="احجزي عبر واتساب">Book via WhatsApp</span>
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Impressions+Clinic+Riyadh" class="btn btn-ghost btn-lg" target="_blank" rel="noopener noreferrer">
+                        <span data-en="Open in Maps" data-ar="افتح في الخرائط">Open in Maps</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="visit-map" aria-label="Clinic location map">
+                <iframe
+                    src="https://www.google.com/maps?q=Impressions+Clinic+7989+Al+Qala%27a+Riyadh&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Impressions Clinic on Google Maps"></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- =================== FOOTER =================== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.webp" alt="Impressions Clinic emblem" width="72" height="72">
+                    <span class="footer-logo-text">
+                        <span class="footer-logo-primary">Impressions</span>
+                        <span class="footer-logo-sub">CLINIC</span>
+                    </span>
+                </div>
+                <p class="footer-tagline" data-en="Think Beauty. Think Impressions." data-ar="فكري في الجمال. فكري في إمبريشنز.">Think Beauty. Think Impressions.</p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <h4 data-en="Explore" data-ar="استكشفي">Explore</h4>
+                <a href="#legacy" data-en="The Legacy" data-ar="الإرث">The Legacy</a>
+                <a href="#treatments" data-en="Treatments" data-ar="العلاجات">Treatments</a>
+                <a href="#experience" data-en="The Clinic" data-ar="العيادة">The Clinic</a>
+                <a href="#stories" data-en="Patient Stories" data-ar="آراء المريضات">Patient Stories</a>
+                <a href="#visit" data-en="Visit" data-ar="الزيارة">Visit</a>
+            </nav>
+
+            <div class="footer-contact">
+                <h4 data-en="Contact" data-ar="تواصل">Contact</h4>
+                <address>
+                    <a href="tel:+966506185566">+966 50 618 5566</a>
+                    <a href="https://wa.me/966506185566" target="_blank" rel="noopener noreferrer" data-en="WhatsApp" data-ar="واتساب">WhatsApp</a>
+                    <a href="https://instagram.com/impressions.clinic" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <span data-en="Riyadh 13316, KSA" data-ar="الرياض 13316، المملكة العربية السعودية">Riyadh 13316, KSA</span>
+                </address>
+            </div>
+
+            <div class="footer-hours">
+                <h4 data-en="Hours" data-ar="الساعات">Hours</h4>
+                <ul>
+                    <li><span data-en="Sat – Wed" data-ar="السبت – الأربعاء">Sat – Wed</span><span>3 – 9:45 PM</span></li>
+                    <li><span data-en="Thursday" data-ar="الخميس">Thursday</span><span>1 – 7 PM</span></li>
+                    <li class="muted"><span data-en="Friday" data-ar="الجمعة">Friday</span><span data-en="Closed" data-ar="مغلق">Closed</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p data-en="© 2026 Impressions Clinic. Under the supervision of Dr. Ruqayyah Al-Aqla. All rights reserved."
+               data-ar="© 2026 عيادات إمبريشنز. تحت إشراف الدكتورة رقية العقلا. جميع الحقوق محفوظة.">
+                © 2026 Impressions Clinic. Under the supervision of Dr. Ruqayyah Al-Aqla. All rights reserved.
+            </p>
+            <p class="footer-license" data-en="Ministry of Health licensed · Saudi Commission for Health Specialties"
+               data-ar="مرخصة من وزارة الصحة · الهيئة السعودية للتخصصات الصحية">
+                Ministry of Health licensed · Saudi Commission for Health Specialties
+            </p>
+        </div>
+    </div>
+</footer>
+
+<!-- =================== WHATSAPP FAB =================== -->
+<a href="https://wa.me/966506185566" class="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Chat with Impressions Clinic on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" fill="currentColor"/>
+    </svg>
+</a>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
